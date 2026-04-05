@@ -1,0 +1,8 @@
+
+venv/
+node_modules/
+.env
+_pycache_/
+*.pyc
+chroma_db/
+uploaded_docs/
